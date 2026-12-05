@@ -97,7 +97,7 @@
   <a class="sponsor-link" href="https://www.cecam.org/" target="_blank">
     <div class="sponsor-card">
       <div class="sponsor-logo">
-        <img src="/assets/image27/sponsors/cecam_logo.jpeg" alt="CECAM logo">
+        <img src="/assets/image27/sponsors/cecam_logo-3.jpeg" alt="CECAM logo">
       </div>
       <div class="sponsor-details">
         <h3>Centre Européen de Calcul Atomique et Moléculaire (CECAM)</h3>
