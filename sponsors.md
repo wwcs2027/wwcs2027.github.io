@@ -96,7 +96,41 @@
 
 </div>
 
+  <a class="sponsor-link" href="https://www.cecam.org/" target="_blank">
+    <div class="sponsor-card">
+      <div class="sponsor-logo">
+        <img src="/assets/image27/sponsors/CECAM_logo.png" alt="CECAM logo">
+      </div>
+      <div class="sponsor-details">
+        <h3>Centre Européen de Calcul Atomique et Moléculaire (CECAM)</h3>
+        <p>CECAM is a European organization based at EPFL in Lausanne, Switzerland. It promotes fundamental research on advanced computational methods and applies them to major problems in frontier areas of science and technology. Its activities include flagship workshops, schools and conferences.</p>
+      </div>
+    </div>
+  </a>
 
+  <a class="sponsor-link" href="https://cssociety.org/" target="_blank">
+    <div class="sponsor-card">
+      <div class="sponsor-logo">
+        <img src="/assets/image27/sponsors/CSS_logo.jpg" alt="Complex Systems Society (CSS)">
+      </div>
+      <div class="sponsor-details">
+        <h3>Complex Systems Society (CSS)</h3>
+        <p>The Society aims to promote complex systems research pure and applied, assist and advise on problems of complex systems education, concern itself with the broader relations of complex systems to society, foster the interaction between complex systems scientists of different countries, establish a sense of identity amongst complexity scientists, and represent the complexity community at all international levels.</p>
+      </div>
+    </div>
+  </a>
+
+  <a class="sponsor-link" href="https://netscisociety.net/" target="_blank">
+    <div class="sponsor-card">
+      <div class="sponsor-logo">
+        <img src="/assets/image27/sponsors/NSS_logo.png" alt="Network Science Society (NSS)">
+      </div>
+      <div class="sponsor-details">
+        <h3>Network Science Society (NSS)</h3>
+        <p>The Network Science Society was founded to help the network science community thrive. It organizes the NetSci conference, held every year since 2006, which brings together the highly interdisciplinary community of researchers working on networks.</p>
+      </div>
+    </div>
+  </a>
 <!--
 
 <div class="sponsor-container">
