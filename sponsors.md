@@ -85,7 +85,7 @@
   <a class="sponsor-link" href="http://css-fr.org/" target="_blank">
     <div class="sponsor-card">
       <div class="sponsor-logo">
-        <img src="/assets/image27/sponsors/CSS_FR_logo.png" alt="CSS/FR, Société Française des Systèmes Complexes">
+        <img src="/assets/image27/sponsors/css-fr_fra.svg" alt="CSS/FR, Société Française des Systèmes Complexes">
       </div>
       <div class="sponsor-details">
         <h3>Société Française des Systèmes Complexes (CSS/FR)</h3>
